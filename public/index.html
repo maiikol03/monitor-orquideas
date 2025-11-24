@@ -3,21 +3,18 @@
 <head>
   <meta charset="utf-8">
   <title>Monitoreo de Orquídeas</title>
-
-  <!-- Enlazar CSS externo -->
   <link rel="stylesheet" href="estilo.css">
 </head>
-
 <body>
 
 <header>
-  🌱 Sistema de Monitoreo de Orquídeas
+  Sistema de Monitoreo de Orquídeas
 </header>
 
 <div class="container">
 
   <div class="card">
-    <h2>📅 Calendario de Riego</h2>
+    <h2>Calendario de Riego</h2>
 
     <label>Día</label>
     <select id="dia">
@@ -40,24 +37,23 @@
   </div>
 
   <div class="card">
-    <h2>📡 Datos en Tiempo Real</h2>
+    <h2>Datos en Tiempo Real</h2>
     <button onclick="obtenerDatos()">Obtener Datos</button>
 
     <div class="data-box">
-      🌫 Humedad: <span id="valorHumedad">--</span>%<br>
-      🌡 Temperatura: <span id="valorTemperatura">--</span>°C
+      Humedad: <span id="valorHumedad">--</span>%<br>
+      Temperatura: <span id="valorTemperatura">--</span>°C
     </div>
   </div>
 
   <div class="card">
-    <h2>📊 Historial</h2>
+    <h2>Historial</h2>
     <button onclick="cargarHistorial()">Cargar Historial</button>
     <ul id="historial"></ul>
   </div>
 
 </div>
 
-<!-- ENLACE A JS -->
 <script src="main.js"></script>
 </body>
 </html>
