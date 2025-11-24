@@ -2,19 +2,19 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
-  <title>Monitoreo de Orquídeas</title>
+  <title>Monitoreo de orquídeas</title>
   <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
 
 <header>
-  Sistema de Monitoreo de Orquídeas
+  Sistema de monitoreo de orquídeas
 </header>
 
 <div class="container">
 
   <div class="card">
-    <h2>Calendario de Riego</h2>
+    <h2>Calendario de riego</h2>
 
     <label>Día</label>
     <select id="dia">
@@ -30,15 +30,15 @@
     <label>Hora</label>
     <input id="hora" type="time">
 
-    <button onclick="guardarCalendario()">Guardar Calendario</button>
-    <button onclick="cargarCalendario()">Ver Calendario</button>
+    <button onclick="guardarCalendario()">Guardar calendario</button>
+    <button onclick="cargarCalendario()">Ver calendario</button>
 
     <ul id="listaCalendario"></ul>
   </div>
 
   <div class="card">
-    <h2>Datos en Tiempo Real</h2>
-    <button onclick="obtenerDatos()">Obtener Datos</button>
+    <h2>Datos en tiempo real</h2>
+    <button onclick="obtenerDatos()">Obtener datos</button>
 
     <div class="data-box">
       Humedad: <span id="valorHumedad">--</span>%<br>
@@ -48,7 +48,7 @@
 
   <div class="card">
     <h2>Historial</h2>
-    <button onclick="cargarHistorial()">Cargar Historial</button>
+    <button onclick="cargarHistorial()">Cargar historial</button>
     <ul id="historial"></ul>
   </div>
 
